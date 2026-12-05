@@ -1,0 +1,30 @@
+{
+  "Name": "Neural synchronization is strongest to the spectral flux of slow music and depends on familiarity and beat salience",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Molly J. Henry",
+    "Olivia Wen",
+    "Kristin Weineck"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17605/osf.io/y5xhs",
+      "URL": "https://osf.io/y5xhs/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2021.11.29.470396",
+    "https://osf.io/y5xhs/",
+    "https://doi.org/10.7554/elife.75515",
+    "https://doi.org/10.7554/elife.75515.sa0",
+    "https://doi.org/10.7554/elife.75515.sa1",
+    "https://doi.org/10.7554/elife.75515.sa2"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Council of the Max Planck Society Ethics Council in compliance with the Declaration of Helsinki (Application No: 2019_04)."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
